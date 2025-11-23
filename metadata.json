@@ -1,0 +1,7 @@
+{
+  "name": "Company Research Agent",
+  "description": "An AI-powered agent that researches companies using Google Search and generates detailed, editable account plans.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
